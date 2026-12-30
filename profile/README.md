@@ -1,1 +1,1 @@
-![Periodiza Fit Personal](banner.png)
+![Periodiza Fit](banner.png)
